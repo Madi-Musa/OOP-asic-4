@@ -1,0 +1,8 @@
+- http://localhost:8080/depots
+- http://localhost:8080/drivers
+- http://localhost:8080/routes
+- http://localhost:8080/buses
+- http://localhost:8080/commuters
+- http://localhost:8080/trips
+- http://localhost:8080/payments
+- http://localhost:8080/inspectors
